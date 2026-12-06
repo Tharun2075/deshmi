@@ -1,0 +1,11 @@
+Deshmi
+Copyright 2026 Dr. Tharun Reddy Kandukuri and Niteesh Kumar Reddy
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-party components keep their own licences and are not redistributed here:
+- Generative model: openbmb/MiniCPM5-2B (Apache-2.0), downloaded from Hugging Face at run time,
+  pinned to commit 42433e90dad95123ab87729fd7011e7110629556.
+- Python packages listed in requirements.txt are installed by the user under their own licences.
+- Contest data (GenAI for Good Challenge: Cities Edition, Zindi) is not included and keeps the
+  licences stated in its SourceManifest.csv.

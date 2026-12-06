@@ -1,0 +1,12 @@
+# packs, tools and tests (CPU only, no model calls)
+numpy
+pandas
+openpyxl
+pdfplumber
+pyproj
+shapely
+rasterio
+pytest
+# model loader (harness/deshmi/generate.py), only for the base-answer pipeline; pick one backend
+# mlx-lm (Apple silicon) | vllm (Linux + NVIDIA) | transformers + torch
+huggingface_hub
